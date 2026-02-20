@@ -1,0 +1,17 @@
+For Pt2 of the Project:
+
+Wrote the code by adapting Agent Miller's code from the project base. When project path #2 (Two VPNs) so focused on SSH brute forcing
+
+Changes: 
+  - Changed the logging methods to use systemd because auth.log is no longer the regular logging method
+  - Changed Regex to match systemd logging format
+  - Debugged
+  - Changed sleep time to 10 seconds for trial purposes
+
+Testing
+  - Attempted to SSH in from another VPN repeatedly
+  - Worked for both empty fields and incorrect passwords
+  - See attatched screen shots
+
+Note to add:
+  - Good mitigation for brute forcing SSH is increasing the timeout for repeat mistaken passwords or disabling remote passwords altogether and only using public-private key pairs. This can all be done is SSH config.
